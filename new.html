@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>News | Brightsap Recipe Book</title>
+<link rel="icon" type="image/png" href="images/brightsap.png">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* NEWS PAGE */
+
+.news-hero{
+
+background:#556B2F;
+color:white;
+text-align:center;
+padding:60px 20px;
+
+}
+
+.news-container{
+
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+
+}
+
+.news-item{
+
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.news-item h3{
+
+color:#556B2F;
+margin-bottom:10px;
+
+}
+
+.date{
+
+color:gray;
+font-size:14px;
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- =====================
+     HEADER NAVIGATION
+===================== -->
+<header class="main-header">
+  <div class="header-container">
+    <!-- Logo top-left -->
+    <div class="logo">
+      <img src="images/brightsap.jpg" alt="Brightsap Logo" class="header-logo">
+    </div>
+
+    <!-- Navigation top-right -->
+    <nav class="nav-links">
+    	<a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="new.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Right controls -->
+    <div class="header-controls">
+      <input type="text" id="search" placeholder="Search recipes...">
+      <button id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<!-- =====================
+       HERO CAROUSEL
+===================== -->
+<section class="hero">
+  <div class="hero-slides">
+    <div class="slide" style="background-image:url('images/jollof.jpg')"></div>
+    <div class="slide" style="background-image:url('images/fried_rice.jpg')"></div>
+    <div class="slide" style="background-image:url('images/egusi.jpg')"></div>
+     <div class="slide" style="background-image:url('images/moi_moi.jpg')"></div>
+      <div class="slide" style="background-image:url('images/pounded_yam.jpg')"></div>
+      <div class="slide" style="background-image:url('images/suya.jpg')"></div>
+  </div>
+
+  <div class="hero-overlay">
+    <img src="images/brightsap.jpg" alt="Brightsap Logo" class="hero-logo" />
+    <h1>Brightsap Recipe Book</h1>
+    <p>Beautifully curated by OLUWADAMILOLA, a Food Scientist. Discover delicious meals, step-by-step instructions, and tasty inspiration for every day home cooking!</p>
+    <div class="controls">
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+    <div class="dots-container"></div>
+  </div>
+</section>
+
+
+
+
+
+<!-- NEWS -->
+
+<section class="news-container">
+
+
+
+<div class="news-item">
+
+<h3>
+
+New Recipes Added
+
+</h3>
+
+<p class="date">
+
+January 2026
+
+</p>
+
+<p>
+
+We have added new delicious recipes for you to enjoy.
+
+</p>
+
+</div>
+
+
+
+
+<div class="news-item">
+
+<h3>
+
+Website Updated
+
+</h3>
+
+<p class="date">
+
+December 2025
+
+</p>
+
+<p>
+
+Our website now includes new features and improved design.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="news-item">
+
+<h3>
+
+Healthy Recipes Section
+
+</h3>
+
+<p class="date">
+
+November 2025
+
+</p>
+
+<p>
+
+Check out our new healthy recipes category.
+
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3>About Brightsap</h3>
+        <p>Brightsap Recipe Book is curated by <strong>OLUWADAMILOLA</strong>, a Food Scientist passionate about preserving authentic flavors while presenting them in a modern, easy-to-follow format. Our recipes combine tradition, creativity, and accessibility, designed to help home cooks of all levels succeed in the kitchen.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Subscribe</h3>
+        <p>Sign up to receive weekly recipes, cooking tips, and culinary inspiration straight to your inbox.</p>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:damilolaope01@gmail.com">damilolaope01@gmail.com</a></p>
+        <p>Phone: +234 8079228247</p>
+        <p>Location: Ajah, Lagos, Nigeria</p>
+        <div class="footer-map">
+          <iframe src="https://www.google.com/maps?q=Nigeria&output=embed" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <p style="text-align:center; font-size:0.9rem;">&copy; 2026 Brightsap Recipe Website. All rights reserved. Content is for personal use only. Unauthorized reproduction is prohibited.</p>
+  </div>
+
+  <div class="footer-bg"></div>
+  <div class="footer-particles"></div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

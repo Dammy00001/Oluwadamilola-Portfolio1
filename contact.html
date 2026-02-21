@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Brightsap Recipe Book</title>
+<link rel="icon" type="image/png" href="images/brightsap.png">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+
+   
+   
+</head>
+
+/* CONTACT PAGE */
+
+.contact-hero{
+
+height:250px;
+
+background:#556B2F;
+
+color:white;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+
+
+.contact-container{
+
+max-width:1100px;
+
+margin:auto;
+
+padding:50px 20px;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+}
+
+
+
+.contact-box{
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.contact-box h2{
+
+margin-bottom:15px;
+
+color:#556B2F;
+
+}
+
+
+
+.contact-box input{
+
+width:100%;
+
+padding:12px;
+
+margin-bottom:15px;
+
+border-radius:5px;
+
+border:1px solid #ccc;
+
+}
+
+
+
+.contact-box textarea{
+
+width:100%;
+
+padding:12px;
+
+height:120px;
+
+border-radius:5px;
+
+border:1px solid #ccc;
+
+}
+
+
+
+.contact-box button{
+
+background:#556B2F;
+
+color:white;
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:25px;
+
+cursor:pointer;
+
+}
+
+
+
+.contact-info p{
+
+margin-bottom:10px;
+
+}
+
+
+
+.map{
+
+margin-top:40px;
+
+}
+
+
+
+iframe{
+
+width:100%;
+
+height:300px;
+
+border:0;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<!-- =====================
+     HEADER NAVIGATION
+===================== -->
+<header class="main-header">
+  <div class="header-container">
+    <!-- Logo top-left -->
+    <div class="logo">
+      <img src="images/brightsap.jpg" alt="Brightsap Logo" class="header-logo">
+    </div>
+
+    <!-- Navigation top-right -->
+    <nav class="nav-links">
+    	<a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="new.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Right controls -->
+    <div class="header-controls">
+      <input type="text" id="search" placeholder="Search recipes...">
+      <button id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<!-- =====================
+       HERO CAROUSEL
+===================== -->
+<section class="hero">
+  <div class="hero-slides">
+    <div class="slide" style="background-image:url('images/jollof.jpg')"></div>
+    <div class="slide" style="background-image:url('images/fried_rice.jpg')"></div>
+    <div class="slide" style="background-image:url('images/egusi.jpg')"></div>
+     <div class="slide" style="background-image:url('images/moi_moi.jpg')"></div>
+      <div class="slide" style="background-image:url('images/pounded_yam.jpg')"></div>
+      <div class="slide" style="background-image:url('images/suya.jpg')"></div>
+  </div>
+
+  <div class="hero-overlay">
+    <img src="images/brightsap.jpg" alt="Brightsap Logo" class="hero-logo" />
+    <h1>Brightsap Recipe Book</h1>
+    <p>Beautifully curated by OLUWADAMILOLA, a Food Scientist. Discover delicious meals, step-by-step instructions, and tasty inspiration for every day home cooking!</p>
+    <div class="controls">
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+    <div class="dots-container"></div>
+  </div>
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section class="contact-container">
+
+
+
+<div class="contact-box">
+
+
+<h2>Send Message</h2>
+
+
+<input placeholder="Full Name">
+
+<input placeholder="Email">
+
+<input placeholder="Subject">
+
+
+<textarea placeholder="Your Message"></textarea>
+
+
+<button>
+
+Send Message
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="contact-box contact-info">
+
+
+<h2>Contact Information</h2>
+
+
+<p>
+
+📧 Email:
+
+damilolaope01@gmail.com
+
+</p>
+
+
+<p>
+
+📞 Phone:
+
++234 807 922 8247
+
+</p>
+
+
+<p>
+
+📍 Address:
+
+Ajah, Lagos, Nigeria
+
+</p>
+
+
+
+<br>
+
+
+
+<h3>Opening Hours</h3>
+
+
+<p>
+
+Monday - Friday
+
+9:00AM - 5:00PM
+
+</p>
+
+
+<p>
+
+Saturday
+
+10:00AM - 3:00PM
+
+</p>
+
+
+<p>
+
+Sunday
+
+Closed
+
+</p>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- MAP -->
+
+<section class="map">
+
+<iframe
+
+src="https://maps.google.com/maps?q=Lagos&t=&z=13&ie=UTF8&iwloc=&output=embed">
+
+</iframe>
+
+</section>
+
+
+
+<!-- =====================
+       FOOTER
+===================== -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-grid">
+      <div class="footer-column" id="about">
+        <h3>About Brightsap</h3>
+        <p>Brightsap Recipe Book is curated by <strong>OLUWADAMILOLA</strong>, a Food Scientist passionate about preserving authentic African flavors while presenting them in a modern, easy-to-follow format.</p>
+        <p>Discover delicious meals, step-by-step instructions, and culinary inspiration designed for everyday home cooking.</p>
+        <p>Follow us on social media for weekly updates, tips, and new recipes:</p>
+        <div class="social-icons">
+          <a href="#" target="_blank">🌐 Website</a> |
+          <a href="#" target="_blank">📸 Instagram</a> |
+          <a href="#" target="_blank">👍 Facebook</a> |
+          <a href="#" target="_blank">🐦 Twitter</a>
+        </div>
+      </div>
+
+      <div class="footer-column" id="news">
+        <h3>Quick Links</h3>
+       <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+<a href="contact.html">Contact</a>
+        </ul>
+      </div>
+
+      <div class="footer-column" id="blog">
+        <h3>Subscribe</h3>
+        <p>Get weekly recipes, cooking tips, and updates straight to your inbox.</p>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-column" id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: 📧 <a href="mailto:damilolaope01@gmail.com">damilolaope01@gmail.com</a></p>
+        <p>Phone: +234 8079228247</p>
+        <p>Location: Ajah, Lagos, Nigeria</p>
+
+        <div class="footer-map">
+          <iframe 
+            src="https://www.google.com/maps?q=Nigeria&output=embed"
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <p style="text-align:center; font-size:0.9rem;">
+      &copy; 2026 Brightsap Recipe Website. All rights reserved.  
+      Content is for personal use only. Unauthorized reproduction is prohibited.
+    </p>
+  </div>
+
+  <div class="footer-bg"></div>
+  <div class="footer-particles"></div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

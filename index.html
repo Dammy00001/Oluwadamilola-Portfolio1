@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brightsap Recipe Book</title>
+   <link rel="icon" type="image/png" href="images/brightsap.png">
+   
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- =====================
+     HEADER NAVIGATION
+===================== -->
+<header class="main-header">
+  <div class="header-container">
+    <!-- Logo top-left -->
+    <div class="logo">
+      <img src="images/brightsap.jpg" alt="Brightsap Logo" class="header-logo">
+    </div>
+
+    <!-- Navigation top-right -->
+    <nav class="nav-links">
+       <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="new.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Right controls -->
+    <div class="header-controls">
+      <input type="text" id="search" placeholder="Search recipes...">
+      <button id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<!-- =====================
+       HERO CAROUSEL
+===================== -->
+<section class="hero">
+  <div class="hero-slides">
+    <div class="slide" style="background-image:url('images/jollof.jpg')"></div>
+    <div class="slide" style="background-image:url('images/fried_rice.jpg')"></div>
+    <div class="slide" style="background-image:url('images/egusi.jpg')"></div>
+     <div class="slide" style="background-image:url('images/moi_moi.jpg')"></div>
+      <div class="slide" style="background-image:url('images/pounded_yam.jpg')"></div>
+      <div class="slide" style="background-image:url('images/suya.jpg')"></div>
+  </div>
+
+  <div class="hero-overlay">
+    <img src="images/brightsap.jpg" alt="Brightsap Logo" class="hero-logo" />
+    <h1>Brightsap Recipe Book</h1>
+    <p>Beautifully curated by OLUWADAMILOLA, a Food Scientist. Discover delicious meals, step-by-step instructions, and tasty inspiration for every day home cooking!</p>
+    <div class="controls">
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+    <div class="dots-container"></div>
+  </div>
+</section>
+
+<!-- =====================
+       CATEGORY FILTERS
+===================== -->
+<div class="category-filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="main">Main</button>
+  <button class="filter-btn" data-filter="side">Side</button>
+  <button class="filter-btn" data-filter="snack">Snack</button>
+</div>
+
+<!-- =====================
+       RECIPE CARDS
+===================== -->
+<main>
+  <section class="recipes" id="recipes">
+    <!-- Example Recipe Card -->
+    <div class="recipe-card fade" data-ingredients="2 cups rice, 1 cup tomato paste, 1 onion, Spices" data-category="Main">
+      <img src="images/jollof.jpg" alt="Jollof Rice" class="recipe-img"/>
+      <h2>Brightsap Jollof Rice</h2>
+      <p>Everyone's favourite West African rice dish.</p>
+
+      <p class="link">View Recipe →</p>
+    </div>
+    
+    <div class="recipe-card fade" data-ingredients="2 cups rice, 1/2 cup vegetables, Spices" data-category="Main">
+      <img src="images/fried_rice.jpg" alt="Fried Rice" class="recipe-img"/>
+      <h2>Fried Rice</h2>
+      <p>Brightsap Yummylicious rice dish.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Melon seeds, Spinach, Palm oil, Seasoning" data-category="Side">
+      <img src="images/egusi.jpg" alt="Egusi Soup" class="recipe-img"/>
+      <h2>Brightsap Egusi Soup</h2>
+      <p>Delicious melon seed soup with greens.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Ground beans, Pepper, Oil, Seasoning" data-category="Snack">
+      <img src="images/moi_moi.jpg" alt="Moi Moi" class="recipe-img"/>
+      <h2>Brightsap Bean Pudding</h2>
+      <p>Steamed bean pudding, soft and flavorful.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Pounded yam, Egusi soup, Vegetables" data-category="Main">
+      <img src="images/pounded_yam.jpg" alt="Pounded Yam & Egusi" class="recipe-img"/>
+      <h2>Brightsap Pounded Yam and Egusi</h2>
+      <p>Classic Nigerian comfort food.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Beef, Spices, Skewers" data-category="Snack">
+      <img src="images/suya.jpg" alt="Suya" class="recipe-img"/>
+      <h2>Brightsap Spicy Suya</h2>
+      <p>Spicy grilled beef skewers.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Beans, Oil, Spices" data-category="Snack">
+      <img src="images/akara.jpg" alt="Akara" class="recipe-img"/>
+      <h2>Brightsap Bean Biscuit</h2>
+      <p>Fried bean cakes.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Fish or meat, Pepper, Spices" data-category="Main">
+      <img src="images/pepper_soup.jpg" alt="Pepper Soup" class="recipe-img"/>
+      <h2>Brightsap Spicy Pepper Soup</h2>
+      <p>Hot and spicy broth.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Fufu, Light soup, Meat/Vegetables" data-category="Main">
+      <img src="images/fufu.jpg" alt="Fufu & Light Soup" class="recipe-img"/>
+      <h2>Brightsap Fufu and Light Soup</h2>
+      <p>Smooth fufu with tasty light soup.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Ogbono seeds, Meat, Palm oil, Vegetables" data-category="Side">
+      <img src="images/ogbono.jpg" alt="Ogbono Soup" class="recipe-img"/>
+      <h2>Brightsap Ogbono Soup</h2>
+      <p>Delicious thickened soup.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Yam, Palm oil, Vegetables, Spices" data-category="Main">
+      <img src="images/yam_porridge.jpg" alt="Yam Porridge" class="recipe-img"/>
+      <h2>Brightsap Yam Porridge</h2>
+      <p>Soft and creamy yam stew.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+    <div class="recipe-card fade" data-ingredients="Plantains, Oil, Salt, Sugar" data-category="Snack">
+      <img src="images/plantain.jpg" alt="Fried Plantain" class="recipe-img"/>
+      <h2>Brightsap Fried Plantain</h2>
+      <p>Sweet fried plantain slices.</p>
+      <p class="link">View Recipe →</p>
+    </div>
+  </section>
+
+  <p id="no-results" style="display:none;text-align:center;margin-top:20px;">😔 No recipes found.</p>
+</main>
+
+<!-- =====================
+       FOOTER
+===================== -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-grid">
+      <div class="footer-column" id="about">
+        <h3>About Brightsap</h3>
+        <p>Brightsap Recipe Book is curated by <strong>OLUWADAMILOLA</strong>, a Food Scientist passionate about preserving authentic African flavors while presenting them in a modern, easy-to-follow format.</p>
+        <p>Discover delicious meals, step-by-step instructions, and culinary inspiration designed for everyday home cooking.</p>
+        <p>Follow us on social media for weekly updates, tips, and new recipes:</p>
+        <div class="social-icons">
+          <a href="#" target="_blank">🌐 Website</a> |
+          <a href="#" target="_blank">📸 Instagram</a> |
+          <a href="#" target="_blank">👍 Facebook</a> |
+          <a href="#" target="_blank">🐦 Twitter</a>
+        </div>
+      </div>
+
+      <div class="footer-column" id="news">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="new.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column" id="blog">
+        <h3>Subscribe</h3>
+        <p>Get weekly recipes, cooking tips, and updates straight to your inbox.</p>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-column" id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: 📧 <a href="mailto:damilolaope01@gmail.com">damilolaope01@gmail.com</a></p>
+        <p>Phone: +234 8079228247</p>
+        <p>Location: Ajah, Lagos, Nigeria</p>
+
+        <div class="footer-map">
+          <iframe 
+            src="https://www.google.com/maps?q=Nigeria&output=embed"
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <p style="text-align:center; font-size:0.9rem;">
+      &copy; 2026 Brightsap Recipe Website. All rights reserved.  
+      Content is for personal use only. Unauthorized reproduction is prohibited.
+    </p>
+  </div>
+
+  <div class="footer-bg"></div>
+  <div class="footer-particles"></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
